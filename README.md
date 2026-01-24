@@ -1,6 +1,6 @@
 <div align="center">
 
-  # Hi there, I'm Mohammed Abduljaleel Al-Barkani 👋
+  # Hi there, I'm Mohammed Abduljaleel Al-Barakani 👋
   
   ### Full-Stack Developer | PHP | Laravel | CodeIgniter | JavaScript
 
